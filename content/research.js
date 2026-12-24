@@ -6,7 +6,7 @@
  *   { key: 'id',  // unique within the graph; internal handle only
  *     kind: 'method',  // kind: 'method' or 'science'
  *     label: 'Title', sub: 'subtitle',
- *     lead: 'One line description.',
+ *     lead: 'One line description under 85 chars.',
  *     focus: ['point', 'point'],
  *     match: ['project', 'keywords'] }
  *
@@ -32,7 +32,7 @@ window.RESEARCH_GRAPH = {
 		{
 			key: 'stats', kind: 'method',
 			label: 'Statistics & Uncertainty', sub: 'conformal prediction · graphs',
-			lead: 'Making model predictions more reliable, interpretable, and uncertainty-aware.',
+			lead: 'Data modelling and making predictions reliable, explainable, and uncertainty-aware.',
 			focus: ['Uncertainty quantification', 'Conformal prediction', 'Graph-based modelling'],
 			match: ['graph', 'uncertainty quantification']
 		},
