@@ -32,12 +32,25 @@ window.PROJECTS = [
 		shortTitle: 'FAIRe-fier',
 		image: 'images/project/fairefier.png',
 		year: 2025,
-		abstract: 'High-quality metadata is essential for making environmental DNA datasets reusable, but checking metadata quality can be inconsistent and time-consuming. FAIRe-fier validates metadata completeness and consistency against FAIR data principles through a web-based interface that requires no scripting. The tool helps researchers produce more standardised, discoverable, reusable, and interoperable biodiversity data.',
+		abstract: 'High-quality metadata is essential for making environmental DNA datasets reusable, but checking metadata quality can be inconsistent and time-consuming. Built upon the <a href="https://doi.org/10.1002/edn3.70100" target="_blank" rel="noopener noreferrer">FAIR eDNA metadata guidelines</a>, FAIRe-fier validates metadata completeness and consistency through a web-based interface that requires no scripting. The tool helps researchers produce more standardised, discoverable, reusable, and interoperable biodiversity data.',
 		keywords: ['app', 'biodiversity', 'software'],
 		links: {
 			doi: 'http://hdl.handle.net/102.100.100/706519',
 			app: 'https://shiny.csiro.au/FAIRe-fier',
 			code: 'http://hdl.handle.net/102.100.100/734538'
+		}
+	},
+	{
+		id: 'project-fairedna',
+		title: 'FAIR eDNA: Metadata Standards and Guidelines for Environmental DNA',
+		shortTitle: 'FAIR eDNA',
+		image: 'images/project/fairedna.png',
+		year: 2025,
+		abstract: 'Making environmental DNA (eDNA) data accessible and reusable is essential for effective data sharing across the eDNA community. FAIR eDNA introduces a standardised metadata checklist, data formatting guidelines, and supporting tools developed through community collaboration to improve data consistency and interoperability. The framework helps researchers adopt FAIR data practices, enabling more reliable data integration and reuse to support eDNA research and monitoring.',
+		keywords: ['biodiversity', 'pipeline', 'software'],
+		links: {
+			doi: 'https://doi.org/10.1002/edn3.70100',
+			code: 'https://github.com/FAIR-eDNA'
 		}
 	},
 	{
