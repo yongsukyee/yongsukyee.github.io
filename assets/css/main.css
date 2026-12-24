@@ -1067,7 +1067,6 @@ body.modal-open { overflow: hidden; }
 .term-key { display: inline-block; min-width: 5em; color: var(--link); }
 .term-key::after { content: ":"; color: var(--text-soft); }
 .term-val { color: var(--text); }
-.term-status .dot { color: var(--accent); }
 
 .cv-row { margin: 0 0 1.8em; }
 
