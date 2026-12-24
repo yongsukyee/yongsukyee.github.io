@@ -34,7 +34,7 @@ window.RESEARCH_GRAPH = {
 			label: 'Statistics & Uncertainty', sub: 'conformal prediction · graphs',
 			lead: 'Data modelling and making predictions reliable, explainable, and uncertainty-aware.',
 			focus: ['Uncertainty quantification', 'Conformal prediction', 'Graph-based modelling'],
-			match: ['graph', 'uncertainty quantification']
+			match: ['graph learning', 'uncertainty quantification']
 		},
 		{
 			key: 'anomaly', kind: 'method',
